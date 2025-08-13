@@ -1,0 +1,81 @@
+githubに
+1. 全探索（Brute Force） – 8問
+    (test). エラストテネスのふるい　
+	1.	順列全列挙（next_permutation） – AOJ ITP1_7_D
+	2.	部分集合列挙（bit全探索） – AOJ ITP1_7_C
+	3.	桁和の条件付き合計 – AtCoder ABC083B
+	4.	全探索TSP（N≤8） – AOJ DPL_2_A
+	5.	3つの整数の組み合わせカウント – AtCoder ABC051B
+	6.	コイン組み合わせ – AtCoder ABC087B
+	7.	区間総和で条件達成 – AtCoder ABC098C
+	8.	最大部分和（O(N^3)全探索版） – AOJ ALDS1_5_D
+
+⸻
+
+2. 探索・バックトラッキング – 10問
+	9.	N-Queens（8×8） – AOJ ALDS1_13_A
+	10.	Knight’s Tour – Kattis “knight”
+	11.	数独ソルバー – LeetCode #37
+	12.	迷路探索（DFS） – AtCoder ABC007C
+	13.	8パズル（BFS） – AOJ ALDS1_13_B
+	14.	ワードサーチ – LeetCode #79
+	15.	ラテン方格生成 – Kattis “latinsquare”
+	16.	順列生成＋制約判定 – AtCoder ABC197C
+	17.	部分パズルの完成判定 – LeetCode #733 Flood Fill
+	18.	追加制約付きN-Queens（対角線含む） – 自作問題可
+
+⸻
+
+3. グラフ探索 – 8問
+	19.	連結成分数（DFS/BFS） – AOJ ALDS1_11_C
+	20.	最短経路（BFS） – AtCoder ABC007C
+	21.	ダイクストラ法 – AOJ GRL_1_A
+	22.	ワーシャルフロイド法 – AOJ GRL_1_C
+	23.	トポロジカルソート – AOJ GRL_4_B
+	24.	橋（Bridge）検出 – AOJ GRL_3_A
+	25.	関節点（Articulation Point） – AOJ GRL_3_B
+	26.	最小全域木（Kruskal） – AOJ GRL_2_A
+
+⸻
+
+4. 動的計画法（DP） – 10問
+	27.	部分和問題（Subset Sum） – AOJ ALDS1_5_A
+	28.	0/1ナップサック – AOJ DPL_1_B
+	29.	完全ナップサック – AOJ DPL_1_A
+	30.	最長増加部分列（LIS） – AOJ DPL_1_D
+	31.	区間DP（行列連鎖積） – AOJ DPL_1_G
+	32.	桁DP（禁止数字あり） – AtCoder ABC154E
+	33.	グリッド上の経路数DP – AtCoder ABC184C
+	34.	bitDP（TSP最適化版） – AOJ DPL_2_A
+	35.	山登りDP（最長経路） – AtCoder Typical DP Contest A
+	36.	確率DP（ギャンブル期待値） – AtCoder ABC300D
+
+⸻
+
+5. 数理・組み合わせ最適化 – 7問
+	37.	ビンパッキング – Kattis “binpack”
+	38.	最大マッチング（2部グラフ） – AOJ GRL_7_A
+	39.	最大流（Ford-Fulkerson） – AOJ GRL_6_A
+	40.	割り当て問題（Hungarian法） – Kattis “assign”
+	41.	ラテン方格＋制約 – 自作 or Kattis
+	42.	整数線形計画の簡易版 – 自作
+	43.	多目的TSP（2人） – 自作 or Kattis
+
+⸻
+
+6. 発展・応用パズル – 7問
+	44.	対角線Sudoku – Kattis “sudokux”
+	45.	不等号Sudoku – 自作
+	46.	Knight’s Tour（必須マス通過） – 自作
+	47.	15パズル（A*探索） – Kattis “15puzzle”
+	48.	多次元ナップサック – AOJ DPL_1_F
+	49.	TSP＋時間制約付き – 自作
+	50.	N-Queens全解列挙＋対称性削除 – 自作
+
+7. 数論（Number Theory） – 5問
+	51. エラトステネスの篩（素数列挙） – AOJ NTL_1_A 
+	52. 素因数分解 – AOJ NTL_1_A（分解パート）試し割り or 前計算した素数で分解
+	53. 最大公約数・最小公倍数（GCD/LCM） – AtCoder ABC118B　ユークリッドの互除法
+	54. 拡張ユークリッド互除法（逆元計算） – AtCoder ABC178D など　ax + by = gcd(a,b) を解く / mod逆元
+	55. 高速べき乗法（Binary Exponentiation） – AtCoder ABC129C など　O(log N) で a^b mod m を計算
+
